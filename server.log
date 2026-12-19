@@ -1,0 +1,22 @@
+INFO Server started successfully
+ERROR Database connection failed
+WARNING Low memory available
+INFO User logged in
+ERROR File not found
+INFO Server running
+WARNING Disk space low
+INFO User logged out
+ERROR Connection timeout
+INFO Request received
+INFO Request completed
+ERROR Database error
+WARNING High CPU usage
+INFO Backup started
+INFO Backup completed
+ERROR Access denied
+INFO New user registered
+WARNING Slow response
+ERROR Server error
+INFO System running
+INFO Application started
+ERROR Network failure

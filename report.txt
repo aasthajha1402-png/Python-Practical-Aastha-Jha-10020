@@ -1,0 +1,12 @@
+
+LOG FILE ANALYSIS REPORT
+
+Total Lines: 22
+Total Words: 75
+Total Characters: 509
+
+Severity Count:
+{'INFO': 11, 'ERROR': 7, 'WARNING': 4}
+
+Top 5 Frequent Words:
+[('info', 11), ('error', 9), ('warning', 4), ('server', 3), ('started', 3)]

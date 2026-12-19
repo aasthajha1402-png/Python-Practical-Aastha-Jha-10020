@@ -1,0 +1,57 @@
+[
+    {
+        "Name": "Aastha",
+        "Department": "IT",
+        "Salary": "30000"
+    },
+    {
+        "Name": "Rahul",
+        "Department": "HR",
+        "Salary": "25000"
+    },
+    {
+        "Name": "Srishti",
+        "Department": "IT",
+        "Salary": "35000"
+    },
+    {
+        "Name": "Aman",
+        "Department": "Sales",
+        "Salary": "28000"
+    },
+    {
+        "Name": "Priya",
+        "Department": "HR",
+        "Salary": "32000"
+    },
+    {
+        "Name": "Rohit",
+        "Department": "IT",
+        "Salary": "40000"
+    },
+    {
+        "Name": "Neha",
+        "Department": "Sales",
+        "Salary": "27000"
+    },
+    {
+        "Name": "Karan",
+        "Department": "IT",
+        "Salary": "38000"
+    },
+    {
+        "Name": "Pooja",
+        "Department": "HR",
+        "Salary": "29000"
+    },
+    {
+        "Name": "Arjun",
+        "Department": "Sales",
+        "Salary": "31000"
+    },
+    {
+        "Name": "Simran",
+        "Department": "IT",
+        "Salary": "36000"
+    }
+]

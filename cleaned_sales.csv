@@ -1,0 +1,17 @@
+Product,Region,Category,Quantity,Price,Total_Sales
+Laptop,North,Electronics,2.0,50000.0,100000.0
+Mobile,South,Electronics,3.0,20000.0,60000.0
+Tablet,East,Electronics,1.0,15000.0,15000.0
+Laptop,West,Electronics,3.0,50000.0,150000.0
+Mouse,North,Accessories,5.0,500.0,2500.0
+Keyboard,South,Accessories,4.0,1000.0,4000.0
+Mobile,East,Electronics,2.0,20000.0,40000.0
+Tablet,West,Electronics,3.0,15000.0,45000.0
+Laptop,North,Electronics,1.0,50000.0,50000.0
+Mouse,South,Accessories,6.0,500.0,3000.0
+Keyboard,East,Accessories,4.0,1000.0,4000.0
+Mobile,West,Electronics,2.0,20000.0,40000.0
+Laptop,North,Electronics,3.0,50000.0,150000.0
+Tablet,South,Electronics,2.0,15000.0,30000.0
+Mouse,East,Accessories,5.0,500.0,2500.0
+Keyboard,West,Accessories,4.0,1000.0,4000.0
